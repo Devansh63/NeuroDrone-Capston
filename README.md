@@ -21,6 +21,8 @@ This project was developed as a **Computer Science Capstone** at **Purdue Univer
 
 NeuroDrone started as a capstone project but quickly became one of the most challenging and rewarding experiences of my CS degree. As someone who worked across the full stack of this project — from setting up the AirSim simulation environment and wiring up the Docker/GPU infrastructure, to implementing the RL agents and processing the depth imaging pipeline — I got a firsthand look at just how different real-world machine learning is from what you read in papers. Reward functions that look clean on paper become humbling fast when your drone decides crashing sideways is an optimal strategy. Getting TD3 to actually converge took far more iteration, debugging, team collaboration than I ever anticipated. Beyond the technical side, this project taught me how to work on a genuinely hard, open-ended problem with a team — managing competing ideas, dividing unfamiliar work, and pushing through the frustrating stretches where nothing works. It's the project I'm most proud of from my time at Purdue, and the one that solidified my interest in pursuing AI more seriously.
 
+<img width="979" height="814" alt="Image" src="https://github.com/user-attachments/assets/fc9fda79-4bac-4dfc-a8cf-b4b1b3097bad" />
+
 ### Motivation
 Traditional drone navigation relies on GPS, which suffers from:
 - Signal unavailability in dense urban or remote environments
